@@ -45,7 +45,10 @@ jobs:
           echo "Step 1: Installing schemachange"
           python -m pip install --upgrade pip
           python -m pip install schemachange
-
+          
+          echo "Step 2: Verifying Snowflake connection"
+          schemachange verify
+          
           echo "Step 2: Running schemachange"
 
           schemachange \
